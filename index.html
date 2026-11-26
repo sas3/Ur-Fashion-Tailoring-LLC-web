@@ -210,6 +210,33 @@
     .service-item h3 { margin: 22px 0 8px; font-family: var(--serif); font-size: 23px; font-weight: 600; }
     .service-item p { max-width: 290px; margin: 0; color: #62656a; font-size: 13px; line-height: 1.7; }
 
+    .mills-section { padding-block: 86px 100px; }
+    .mills-section .section-heading { margin-bottom: 36px; }
+    .mill-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+      list-style: none;
+    }
+    .mill-grid li {
+      display: grid;
+      min-height: 116px;
+      place-items: center;
+      padding: 18px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      text-align: center;
+    }
+    .mill-grid span {
+      font-family: var(--serif);
+      font-size: clamp(15px, 1.5vw, 20px);
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
     .about-section { background: #ece8df; }
     .about-inner { display: grid; grid-template-columns: 1fr 1fr; min-height: 520px; }
     .about-photo-wrap { position: relative; min-height: 420px; overflow: hidden; }
@@ -261,6 +288,7 @@
       .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .service-item:not(:nth-child(4n)) { margin-right: 0; border-right: 0; }
       .service-item:nth-child(odd) { margin-right: 20px; border-right: 1px solid var(--line); }
+      .mill-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .contact-inner { gap: 38px; }
     }
     @media (max-width: 700px) {
@@ -298,6 +326,10 @@
       .service-item:nth-child(odd) { margin-right: 16px; border-right: 1px solid var(--line); }
       .service-item h3 { margin-top: 18px; font-size: 20px; }
       .service-item p { font-size: 12px; }
+      .mills-section { padding-block: 68px 74px; }
+      .mill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .mill-grid li { min-height: 98px; padding: 14px 10px; }
+      .mill-grid span { font-size: 16px; }
       .about-inner { grid-template-columns: 1fr; }
       .about-photo-wrap, .brand-board { min-height: 340px; }
       .about-copy { padding: 54px 0 62px; }
@@ -316,6 +348,7 @@
       .mobile-menu { margin-left: 9px; }
       .mobile-menu summary { font-size: 10px; }
       .service-item h3 { font-size: 18px; }
+      .mill-grid span { font-size: 14px; }
       .contact-copy h2 { font-size: 40px; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -334,6 +367,7 @@
     </a>
     <nav class="desktop-nav" aria-label="Main navigation">
       <a href="#services">Services</a>
+      <a href="#fabrics">Our fabrics</a>
       <a href="#story">Our approach</a>
       <a href="#visit">Find us</a>
     </nav>
@@ -342,6 +376,7 @@
       <summary>Menu</summary>
       <nav aria-label="Mobile navigation">
         <a href="#services">Services</a>
+        <a href="#fabrics">Our fabrics</a>
         <a href="#story">Our approach</a>
         <a href="#visit">Find us</a>
       </nav>
@@ -405,6 +440,28 @@
           <p>Expert tailors take your measurements and stitch each piece with precision, on time.</p>
         </article>
       </div>
+    </section>
+
+    <section class="mills-section wrap" id="fabrics" aria-labelledby="mills-title">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">Exceptional cloth, thoughtfully chosen</div>
+          <h2 id="mills-title">Brands We Work With</h2>
+        </div>
+        <p>Discover distinguished fabric houses celebrated for their heritage, craftsmanship and quality.</p>
+      </div>
+      <ul class="mill-grid" aria-label="Fabric brands">
+        <li><span>ALUMO</span></li>
+        <li><span>Vitale Barberis Canonico (VBC)</span></li>
+        <li><span>Loro Piana</span></li>
+        <li><span>Solbiati</span></li>
+        <li><span>Scabal</span></li>
+        <li><span>Valbiella</span></li>
+        <li><span>Piacenza 1733</span></li>
+        <li><span>Dormeuil</span></li>
+        <li><span>Lanificio F.lli Cerruti – Dal 1881</span></li>
+        <li><span>Colombo</span></li>
+      </ul>
     </section>
 
     <section class="about-section" id="story" aria-labelledby="story-title">
