@@ -70,14 +70,32 @@
       width: 48px;
       aspect-ratio: 1;
       place-items: center;
-      border: 1px solid var(--gold);
-      color: var(--ink);
+      border: 1px solid var(--gold-light);
+      background: var(--ink);
+      box-shadow: 3px 3px 0 rgba(169, 130, 69, .28);
+      color: var(--gold-light);
       font-family: var(--serif);
       font-size: 25px;
       letter-spacing: -1px;
     }
     .brand-copy { display: grid; gap: 2px; }
-    .brand-name { font-family: var(--serif); font-size: 17px; font-weight: 700; }
+    .brand-name {
+      position: relative;
+      width: fit-content;
+      padding-bottom: 4px;
+      font-family: var(--serif);
+      font-size: 17px;
+      font-weight: 700;
+    }
+    .brand-name::after {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 34px;
+      height: 2px;
+      background: var(--gold);
+      content: "";
+    }
     .brand-caption { color: var(--muted); font-size: 9px; letter-spacing: 1.7px; text-transform: uppercase; }
     .desktop-nav { display: flex; align-items: center; gap: clamp(20px, 3vw, 42px); }
     .desktop-nav a, .mobile-menu a {
